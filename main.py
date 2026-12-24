@@ -10,7 +10,7 @@ import os
 
 ENTRY_LINE = (
     "Fry one egg in two spoonfuls of heavy cream instead of oil: "
-    "it boils down into caramelized brown-butter lace around crisp edges "
+    "it bubbles down into caramelized brown-butter lace around crisp edges "
     "while the yolk steams velvety."
 )
 

@@ -58,7 +58,7 @@
 - **Alternate Tightening 2 (156 chars):**
   Fry one egg in two spoonfuls of heavy cream instead of oil: it reduces into nutty brown-butter curds that lace the edges crisp while the yolk stays velvety.
 
-**Choice (revised final, 158 chars):**
-Fry one egg in two spoonfuls of heavy cream instead of oil: it boils down into caramelized brown-butter lace around crisp edges while the yolk steams velvety.
+**Choice (revised final, 160 chars):**
+Fry one egg in two spoonfuls of heavy cream instead of oil: it bubbles down into caramelized brown-butter lace around crisp edges while the yolk steams velvety.
 
-Replacing "curds" with "caramelized brown-butter lace" sounds cleaner and more appetizing, and "boils down" + "steams velvety" explains the exact two-stage magic in plain, vivid kitchen language.
+Replacing "curds" with "caramelized brown-butter lace" sounds cleaner and more appetizing, and "bubbles down" + "steams velvety" captures the exact two-stage pan texture without the figurative idiom of "boils down".

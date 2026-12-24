@@ -6,7 +6,7 @@
 
 A deterministic Python standard-library entry for the **One Egg, One Seriously Upgraded Breakfast** make.fun competition.
 
-> Fry one egg in two spoonfuls of heavy cream instead of oil: it boils down into caramelized brown-butter lace around crisp edges while the yolk steams velvety.
+> Fry one egg in two spoonfuls of heavy cream instead of oil: it bubbles down into caramelized brown-butter lace around crisp edges while the yolk steams velvety.
 
 ## How to Run
 
